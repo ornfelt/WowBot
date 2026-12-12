@@ -64,7 +64,7 @@ namespace WowBot
                 return;
             }
 
-            string exePath = Path.Combine(codeRootDir, @"Code2\C#\BloogBot\Bot\Bootstrapper.exe");
+            string exePath = Path.Combine(codeRootDir, @"dev\cs\BloogBot\Bot\Bootstrapper.exe");
             if (!File.Exists(exePath))
             {
                 Console.WriteLine($"The executable file '{exePath}' does not exist.");

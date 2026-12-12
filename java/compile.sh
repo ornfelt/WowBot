@@ -2,7 +2,7 @@
 #!/bin/bash
 
 # Define variables
-SRC_DIR="$HOME/Code2/C#/WowBot/java"
+SRC_DIR="$HOME/dev/cs/WowBot/java"
 JAR_DIR="$HOME/Downloads/jar_files"
 CLASSPATH="$JAR_DIR/jna-5.13.0.jar:$JAR_DIR/jna-platform-5.13.0.jar:$JAR_DIR/mariadb-java-client-3.2.0.jar:$JAR_DIR/mysql/mysql-connector-j-9.0.0/mysql-connector-j-9.0.0.jar"
 
